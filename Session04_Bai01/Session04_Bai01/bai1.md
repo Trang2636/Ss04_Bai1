@@ -1,6 +1,6 @@
 # Bài 1: Tìm phần còn thiếu trong một yêu cầu
 
-Họ tên:Đặng Thanh Bình
+Họ tên: Đặng Thanh Bình
 Lớp: CNTT2
 
 Đọc `YEU_CAU_nhap.md` rồi điền vào hai phần dưới. Bài này chủ yếu là đọc và viết.
